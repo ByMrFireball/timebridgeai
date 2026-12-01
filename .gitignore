@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Variables de entorno y llaves
+.env
+.env.local
+client/src/constantes/apikey.js
+
+# Archivos subidos por usuarios
+adjuntos/
